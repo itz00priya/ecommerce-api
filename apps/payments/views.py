@@ -50,7 +50,7 @@ class SimulatePaymentView(APIView):
 
     @extend_schema(request=SimulatePaymentSerializer, responses={200: dict})
     def post(self, request):
-        if not settings.DEBUG:
+        if not settings.ALLOW_PAYMENT_SIMULATION:
             return Response(status=status.HTTP_404_NOT_FOUND)
 
         s = SimulatePaymentSerializer(data=request.data)
