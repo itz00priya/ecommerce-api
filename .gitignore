@@ -7,3 +7,5 @@ media/
 .pytest_cache/
 .coverage
 .vscode/
+node_modules/
+dist/

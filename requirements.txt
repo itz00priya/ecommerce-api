@@ -22,3 +22,4 @@ uritemplate==4.2.0
 pytest
 pytest-django
 pytest-cov
+django-cors-headers
